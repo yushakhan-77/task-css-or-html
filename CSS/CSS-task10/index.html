@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h3 {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav {
+            width: 100%;
+            height: 110px;
+            background-color: #2c4054;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+
+
+        div {
+            display: flex;
+            gap: 40px;
+            color: black;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            background-color: #1ABC9C;
+
+        }
+
+        .hero {
+            background-color: #1abc9c;
+            height: 375px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            margin-left: 500px;
+            margin-top: 50px;
+        }
+
+        .hero img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .hero h2 {
+            color: white;
+            font-size: 50px;
+        }
+
+        p {
+            color: white;
+            font-size: 20px;
+        }
+
+        .ui {
+            font-size: 50px;
+            color: black;
+            margin-left: 520px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 25px #9b50ff55;
+        }
+
+        .card:hover img {
+            transform: scale(1.08);
+        }
+
+        .j {
+            background-color: #1abc9c;
+            text-align: center;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+
+        <h3>M.Yusha khan</h3>
+
+        <div>
+            <a href="#">PORTFOLIO</a>
+            <a href="#">ABOUT</a>
+            <a href="#">CONTACT</a>
+        </div>
+
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+
+            <img src="./assits/image/Screenshot 2026-10-11 154849.png" alt="Yusha">
+
+            <h2>M.Yusha Khan</h2>
+            <p>Graphic Artist - Web Designer - Illustrator</p>
+        </div>
+
+    </div>
+    <p class="ui">PORTFOLIO</p>
+    <div class="i">
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/cabin.png"
+                alt="Web Development">
+
+        </div>
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/cake.png"
+                alt="Web Development">
+
+        </div>
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/circus.png"
+                alt="Web Development">
+
+        </div>
+    </div>
+    <br>
+    <div class="o">
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/game.png"
+                alt="Web Development">
+
+        </div>
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/safe.png"
+                alt="Web Development">
+
+        </div>
+        <div class="card" data-name="web development coding computer">
+            <img src="https://startbootstrap.github.io/startbootstrap-freelancer/assets/img/portfolio/submarine.png"
+                alt="Web Development">
+
+        </div>
+    </div>
+    <p class="j">About
+        <h1>Freelancer is a free bootstrap theme created by Start Bootstrap. The download includes the complete source files including HTML, CSS, and JavaScript as well as optional SASS stylesheets for easy customization.  You can create your own custom avatar for the masthead, change the icon in the dividers, and add your email address to the contact form to make it fully functional!</h1>
+    </p>
+   
+</body>
+
+</html>
