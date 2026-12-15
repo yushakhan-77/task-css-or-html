@@ -156,10 +156,13 @@
             align-items: center;
             justify-content: center;
             transition: 0.3s;
+           
         }
+        
 
         .box:hover {
             transform: translateY(-8px);
+             border-top: 4px solid #17152C;
         }
 
         .icon {
