@@ -8,7 +8,7 @@ body {
     background: #f7f1e7;
     color: #192b1c;
     font-family: 'DM Sans', sans-serif;
-
+ 
 }
 
 
@@ -78,7 +78,7 @@ nav a span {
 }
 
 
-.hero1 {
+.hero1{
     min-height: 768px;
     width: 100%;
     position: relative;
@@ -1307,550 +1307,111 @@ form button {
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 #causehouse-footer {
-    background: #192b20;
-    color: #f5f0e7;
-    font-family: Arial, sans-serif;
+  background: #192b20;
+  color: #f5f0e7;
+  font-family: Arial, sans-serif;
 }
 
 .footer-top {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1.2fr;
-    padding: 30px 16%;
-    border-bottom: 1px solid #65713b;
-    gap: 30px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.2fr;
+  padding: 30px 16%;
+  border-bottom: 1px solid #65713b;
+  gap: 30px;
 }
 
 .footer-top h2 {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    font-weight: normal;
-    margin-bottom: 15px;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin-bottom: 15px;
 }
 
 .footer-top h2 span {
-    color: #b4d34d;
-    margin-left: 10px;
+  color: #b4d34d;
+  margin-left: 10px;
 }
 
 .footer-links {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 
 .footer-top p {
-    font-size: 14px;
-    margin-bottom: 17px;
-    cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 17px;
+  cursor: pointer;
 }
 
 .footer-middle {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    padding: 35px 16%;
-    border-bottom: 1px solid #65713b;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  padding: 35px 16%;
+  border-bottom: 1px solid #65713b;
 }
 
 .brand-info h1 {
-    font-family: Georgia, serif;
-    font-size: 65px;
-    margin-bottom: 15px;
+  font-family: Georgia, serif;
+  font-size: 65px;
+  margin-bottom: 15px;
 }
 
 .brand-info p {
-    font-size: 15px;
+  font-size: 15px;
 }
 
 .contact-info {
-    border-left: 1px solid #65713b;
-    padding-left: 30px;
+  border-left: 1px solid #65713b;
+  padding-left: 30px;
 }
 
 .contact-info h2 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: normal;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
 }
 
 .contact-info p {
-    margin-top: 15px;
-    font-size: 14px;
+  margin-top: 15px;
+  font-size: 14px;
 }
 
 .footer-bottom {
-    padding: 18px 16%;
-    font-size: 12px;
+  padding: 18px 16%;
+  font-size: 12px;
 }
 
 .footer-bottom div {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 15px;
 }
 
 @media (max-width: 768px) {
+  .footer-top,
+  .footer-middle {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
 
-    .footer-top,
-    .footer-middle {
-        grid-template-columns: 1fr;
-        padding: 25px;
-    }
+  .contact-info {
+    border-left: none;
+    padding-left: 0;
+  }
 
-    .contact-info {
-        border-left: none;
-        padding-left: 0;
-    }
-
-    .brand-info h1 {
-        font-size: 42px;
-    }
+  .brand-info h1 {
+    font-size: 42px;
+  }
 }
-
-::selection {
+::selection{
     background-color: greenyellow;
     color: #fff;
 }
 
-@media screen and (max-width: 1200px) {
-
-    .hero1-content {
-        width: 60%;
-    }
-
-    .hero1-content h1 {
-        font-size: 85px;
-    }
-
-    .illustration {
-        width: 43%;
-    }
-
-    #a {
-        padding: 40px 8%;
-    }
-
-    .f6 {
-        padding-left: 30px;
-        grid-template-columns: 1fr;
-    }
-
-    .g7 img {
-        height: 450px;
-    }
-
-    #einstein {
-        padding: 40px 6%;
-        gap: 35px;
-    }
-
-    .footer-top,
-    .footer-middle {
-        padding-left: 8%;
-        padding-right: 8%;
-    }
-}
-
-
-@media screen and (max-width: 900px) {
-
-    .navbar {
-        height: auto;
-        padding: 20px;
-        flex-wrap: wrap;
-    }
-
-    .navbar nav {
-        gap: 15px;
-    }
-
-    .navbar nav a {
-        font-size: 18px;
-    }
-
-    .nav-button {
-        padding: 12px 17px;
-    }
-
-    .hero1 {
-        min-height: auto;
-        padding: 45px 25px;
-    }
-
-    .hero1-content {
-        width: 100%;
-    }
-
-    .hero1-content h1 {
-        font-size: clamp(55px, 9vw, 85px);
-    }
-
-    .illustration {
-        position: relative;
-        width: 80%;
-        top: auto;
-        right: auto;
-        display: block;
-        margin: 35px auto 0;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-    }
-
-    .left {
-        border-right: none;
-        border-bottom: 1px solid #c8bda9;
-    }
-
-    .content {
-        grid-template-columns: 1fr;
-    }
-
-    .text-section {
-        border-left: none;
-        border-top: 1px solid #52633d;
-    }
-
-    .e5 {
-        grid-template-columns: 1fr;
-    }
-
-    .f6 {
-        padding: 30px;
-    }
-
-    .k11 {
-        border-left: none;
-        border-top: 1px solid #c8bda9;
-    }
-
-    #einstein {
-        grid-template-columns: 1fr;
-    }
-
-    #davinci {
-        padding-left: 0;
-    }
-
-    .footer-top {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media screen and (max-width: 600px) {
-
-    .navbar {
-        padding: 15px;
-    }
-
-    .logo img {
-        width: 42px;
-        height: 45px;
-    }
-
-    .logo h2 {
-        font-size: 30px;
-    }
-
-    .navbar nav {
-        display: none;
-    }
-
-    .nav-button {
-        font-size: 13px;
-        padding: 11px 14px;
-    }
-
-    .hero1 {
-        padding: 35px 20px;
-    }
-
-    .hero1-content h1 {
-        font-size: 56px;
-        letter-spacing: -2px;
-    }
-
-    .hero1-content p {
-        font-size: 16px;
-    }
-
-    .buttons {
-        flex-wrap: wrap;
-    }
-
-    .primary-button,
-    .secondary-button {
-        font-size: 15px;
-        padding: 13px 17px;
-    }
-
-    .illustration {
-        width: 100%;
-    }
-
-    .top-header {
-        grid-template-columns: 1fr;
-        height: auto;
-    }
-
-    .heading {
-        padding: 30px 20px;
-    }
-
-    .heading h1 {
-        font-size: 45px;
-    }
-
-    .header-right {
-        padding: 20px;
-        border-left: none;
-    }
-
-    .case-nav {
-        grid-template-columns: 1fr 1fr;
-        gap: 15px;
-        padding: 20px 5px;
-        height: auto;
-    }
-
-    .nav-item {
-        gap: 7px;
-    }
-
-    .nav-item p {
-        font-size: 15px;
-    }
-
-    .image-section {
-        padding: 20px 10px;
-    }
-
-    .image-section img {
-        width: 100%;
-    }
-
-    .text-section {
-        padding: 35px 22px;
-    }
-
-    .text-section h2 {
-        font-size: 38px;
-    }
-
-    .left,
-    .right {
-        padding: 30px 20px;
-    }
-
-    .left h1,
-    .right h1 {
-        font-size: 37px;
-    }
-
-    .stats {
-        flex-wrap: wrap;
-    }
-
-    .stats h2 {
-        font-size: 32px;
-    }
-
-    #a {
-        padding: 35px 20px;
-    }
-
-    .b {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .b h1 {
-        font-size: 42px;
-    }
-
-    .b p {
-        font-size: 19px;
-    }
-
-    .c {
-        flex-direction: column;
-        align-items: flex-start;
-        font-size: 17px;
-        gap: 20px;
-    }
-
-    .d {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .e .icon {
-        font-size: 70px;
-    }
-
-    .b2 {
-        grid-template-columns: 1fr;
-        height: auto;
-    }
-
-    .c3 {
-        padding: 25px 20px;
-    }
-
-    .c3 h1 {
-        font-size: 48px;
-    }
-
-    .d4 {
-        padding: 15px 20px;
-        border: none;
-    }
-
-    .f6 {
-        display: block;
-        padding: 20px;
-    }
-
-    .g7 img {
-        height: 350px;
-    }
-
-    .k11 {
-        padding: 35px 22px;
-    }
-
-    .k11 h2 {
-        font-size: 38px;
-    }
-
-    [id="1"] {
-        padding: 30px 20px 0;
-    }
-
-    [id="2"] {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    [id="2"] h1 {
-        font-size: 45px;
-    }
-
-    [id="4"] {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 35px 0;
-    }
-
-    [id="5"] h2 {
-        font-size: 29px;
-    }
-
-    [id="6"] {
-        width: 100%;
-        margin: 20px auto;
-    }
-
-    #einstein {
-        padding: 35px 20px;
-    }
-
-    #newton h1 {
-        font-size: 43px;
-    }
-
-    .malala h2 {
-        font-size: 30px;
-    }
-
-    .mandela {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .khalid label,
-    .edison label {
-        font-size: 24px;
-    }
-
-    .footer-top,
-    .footer-middle {
-        grid-template-columns: 1fr;
-        padding: 30px 20px;
-    }
-
-    .footer-links {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-    }
-
-    .footer-top h2 {
-        font-size: 27px;
-    }
-
-    .brand-info h1 {
-        font-size: 40px;
-    }
-
-    .contact-info {
-        border: none;
-        padding: 20px 0 0;
-    }
-
-    .footer-bottom {
-        padding: 20px;
-    }
-
-    .footer-bottom div {
-        gap: 12px;
-    }
-}
-
-@media screen and (max-width: 380px) {
-
-    .hero1-content h1 {
-        font-size: 46px;
-    }
-
-    .logo h2 {
-        font-size: 25px;
-    }
-
-    .nav-button {
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .heading h1 {
-        font-size: 38px;
-    }
-
-    .b h1 {
-        font-size: 35px;
-    }
-
-    .stats {
-        flex-direction: column;
-    }
-
-    .footer-links {
-        grid-template-columns: 1fr;
-    }
-}
-
-html,
-body {
-    width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
